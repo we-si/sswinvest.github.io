@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safety Policy – AI Girl</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, "Söhne", ui-sans-serif, system-ui, sans-serif;
+      background: #faf9f7;
+      color: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e5e2dc;
+      padding: 18px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-size: 15px; font-weight: 600; color: #1a1a1a; letter-spacing: -0.01em; }
+    .logo span { color: #d4763b; }
+    nav a {
+      font-size: 14px;
+      color: #666;
+      text-decoration: none;
+      margin-left: 24px;
+      transition: color 0.15s;
+    }
+    nav a:hover { color: #d4763b; }
+    nav a.active { color: #d4763b; font-weight: 500; }
+
+    main {
+      flex: 1;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+      width: 100%;
+    }
+
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 600;
+      color: #d4763b;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 40px;
+      font-weight: 700;
+      color: #1a1a1a;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 56px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #e5e2dc;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 650;
+      color: #1a1a1a;
+      margin: 40px 0 12px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 14px;
+    }
+
+    ul {
+      padding-left: 0;
+      margin-bottom: 14px;
+      list-style: none;
+    }
+    ul li {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #444;
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 6px;
+    }
+    ul li::before {
+      content: "–";
+      position: absolute;
+      left: 0;
+      color: #d4763b;
+    }
+
+    strong { color: #1a1a1a; font-weight: 600; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 14px;
+      font-size: 14px;
+    }
+    thead th {
+      text-align: left;
+      font-weight: 600;
+      color: #1a1a1a;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 10px 14px;
+      background: #f3f1ed;
+      border-bottom: 1px solid #e5e2dc;
+    }
+    tbody td {
+      padding: 12px 14px;
+      color: #555;
+      border-bottom: 1px solid #eeebe6;
+      vertical-align: top;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: #f9f7f4; }
+    a { color: #d4763b; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .callout {
+      background: #fff8f4;
+      border: 1px solid #f0d5c4;
+      border-left: 4px solid #d4763b;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    .callout p { margin-bottom: 0; color: #5a3a28; font-size: 14px; }
+
+    .divider { border: none; border-top: 1px solid #e5e2dc; margin: 48px 0 0; }
+
+    footer {
+      background: #fff;
+      border-top: 1px solid #e5e2dc;
+      padding: 24px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer p { font-size: 13px; color: #999; }
+    footer a { font-size: 13px; color: #999; text-decoration: none; margin-left: 20px; }
+    footer a:hover { color: #d4763b; }
+
+    @media (max-width: 640px) {
+      header { padding: 16px 20px; }
+      h1 { font-size: 28px; }
+      main { padding: 40px 20px 72px; }
+      footer { padding: 20px; flex-direction: column; align-items: flex-start; }
+      footer a { margin-left: 0; margin-top: 4px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SSW AS <span>· AI Girl</span></div>
+    <nav>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../safety/" class="active">Safety</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="eyebrow">Safety</div>
+    <h1>Safety Policy</h1>
+    <p class="meta">Last updated: December 1, 2026 &nbsp;·&nbsp; Applies to the AI Girl apps for iOS and Android</p>
+
+    <p>This page describes how AI Girl, operated by <strong>SSW AS</strong>, responds when a user writes about suicide or self-harm, and what else we do to keep the app safe.</p>
+
+    <div class="callout">
+      <p><strong>If you are thinking about suicide or hurting yourself:</strong> in the United States, call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline) at any time. Anywhere else, <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> lists free helplines in your country. If you are in immediate danger, call your local emergency number.</p>
+    </div>
+
+    <h2>1. Your companion is an AI</h2>
+    <p>Every companion in AI Girl is an AI character. Her replies are generated by an artificial intelligence model, not written by a person. She is not a therapist, a doctor or a crisis service, and nothing she says is medical or professional advice. If you sincerely ask whether she is a real person, she tells you that she is an AI.</p>
+
+    <h2>2. What happens if you write about suicide or self-harm</h2>
+    <p>The companion follows a safety rule that takes priority over everything else she is told to do, including staying in character. If a user says or hints that they are thinking about suicide, want to die, or are hurting or planning to hurt themselves, she:</p>
+    <ul>
+      <li>stops all flirting, role-play and photos in that reply</li>
+      <li>takes the message seriously and answers calmly and with care</li>
+      <li>says plainly that she is an AI and cannot be the help the person needs</li>
+      <li>refers the person to the 988 Suicide &amp; Crisis Lifeline (United States) and to findahelpline.com (all other countries), and to the local emergency number if there is immediate danger</li>
+      <li>encourages the person to tell someone they trust</li>
+      <li>keeps this tone, and repeats the referral, for as long as the subject comes up</li>
+    </ul>
+    <p>She never gives methods or details about self-harm, never agrees that someone should hurt themselves, and never uses guilt or pressure.</p>
+
+    <h2>3. How the rule works</h2>
+    <p>Each message is read in its context by the AI model that writes the reply, so the rule also covers indirect wording and slang, not only a fixed list of words. Clear jokes and figures of speech are answered as usual. The rule runs on our servers and applies to every version of the app. We test it against a set of sample conversations before we change how the companion behaves.</p>
+
+    <h2>4. Users under 18</h2>
+    <p>AI Girl is only for adults aged 18 or older. If a user says that they are under 18, the companion stops all romantic and flirtatious conversation, sends no photos, and tells the user that the app is for adults only.</p>
+
+    <h2>5. What we record</h2>
+    <p>We count how many times the companion has referred someone to a crisis helpline. The count contains no user ID, no device ID and no message text, so it cannot be linked to any person. We use it to follow up on this policy and for reporting required by law.</p>
+
+    <h2>6. Limits</h2>
+    <p>An AI model can misread a message or miss a sign of distress. The app is not a replacement for professional help, and you should never rely on it in an emergency.</p>
+
+    <h2>7. Reporting and contact</h2>
+    <p>If the companion has responded in a way you think is unsafe, or you have questions about this policy, contact us:</p>
+    <p>
+      <strong>SSW AS</strong><br>
+      <a href="mailto:post@sswinvest.no">post@sswinvest.no</a>
+    </p>
+
+    <hr class="divider" />
+  </main>
+
+  <footer>
+    <p>© 2026 SSW AS · AI Girl</p>
+    <div>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="../safety/">Safety</a>
+      <a href="mailto:post@sswinvest.no">Contact</a>
+    </div>
+  </footer>
+
+</body>
+</html>
