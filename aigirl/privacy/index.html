@@ -183,7 +183,7 @@
   <main>
     <div class="eyebrow">Legal</div>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: November 26, 2026 &nbsp;·&nbsp; Effective: November 26, 2026</p>
+    <p class="meta">Last updated: December 1, 2026 &nbsp;·&nbsp; Effective: December 1, 2026</p>
 
     <p>AI Girl is operated by <strong>SSW AS</strong>, a Norwegian company. This Privacy Policy explains what data we collect when you use our iOS application, how we use it, and your rights as a user. By using the app you agree to the practices described here.</p>
 
@@ -204,8 +204,10 @@
     <p><strong>Automatically collected:</strong></p>
     <ul>
       <li>Device identifier (Apple Vendor ID / IDFV) — used solely to link your characters to your device. It is never tied to your name or Apple ID, and cannot be used to identify you across other apps.</li>
-      <li>Usage statistics — how many messages are sent (not the text of your messages), which app photos are sent, when the subscription screen is shown, when a new character is created, and when a subscription starts or ends. These are linked only to a random ID created on your device (not your device identifier), and never include your messages.</li>
-      <li><strong>Topic statistics that are not linked to you</strong> — to understand what the app is used for and improve it, an automated system (an AI model run by Anthropic) reads a sample of chat messages at the moment they are sent and records only a general topic and a short general description (for example &ldquo;asks for a photo&rdquo;). The text of the message is not stored, and the record contains no ID, name, IP address or anything else that links it to you or your device. These records are deleted automatically after 90 days. Because they cannot be linked to you, we cannot look up or delete an individual person&rsquo;s records; if you object to this processing, contact us at the address below.</li>
+      <li><strong>Usage statistics</strong> — how many messages are sent (not the text of your messages), which app photos are sent, when the subscription screen is shown, when a new character is created, and when a subscription starts or ends, together with the app version, the iOS version and the country of your App Store account. These are linked only to a random ID created on your device (not your device identifier), and never include your messages.</li>
+      <li><strong>Diagnostics</strong> — if the app crashes, freezes or runs slowly, it sends a short technical summary from Apple&rsquo;s MetricKit (for example the type of crash, launch time and memory use), linked only to the same random ID. It never includes your messages.</li>
+      <li><strong>IP address, for abuse prevention</strong> — when the app contacts our server, the server counts requests per IP address per hour to stop automated misuse. This counter is not linked to your device identifier, your characters or your messages, and is deleted within 60 days.</li>
+      <li><strong>Topic statistics that are not linked to you</strong> — to understand what the app is used for and improve it, an automated system (an AI model run by Anthropic) reads chat messages at the moment they are sent and records only a general topic and a short general description (for example &ldquo;asks for a photo&rdquo;). The message itself is not stored, only the general topic and description, and the record contains no ID, name, IP address or anything else that links it to you or your device. These records are deleted automatically after 90 days. Because they cannot be linked to you, we cannot look up or delete an individual person&rsquo;s records; if you object to this processing, contact us at the address below.</li>
     </ul>
     <p><strong>Information you provide:</strong></p>
     <ul>
@@ -216,9 +218,9 @@
     <p><strong>We do NOT collect:</strong></p>
     <ul>
       <li>Your name, email address, or Apple ID</li>
-      <li>Location data</li>
+      <li>Precise location data (we see only the country of your App Store account)</li>
       <li>Contacts or photos from your device library</li>
-      <li>Health or financial information</li>
+      <li>Health data from your device, or payment details such as card numbers</li>
       <li>Data from other apps or websites</li>
     </ul>
 
@@ -231,6 +233,8 @@
       <li>To personalise AI responses based on information you share in chat</li>
       <li>To generate AI images based on character settings you chose</li>
       <li>To send push notifications (only if you opted in)</li>
+      <li>To keep subscription status correct and for accounting (see section 10)</li>
+      <li>To see which of our own App Store ads lead to installs (see section 5)</li>
       <li>To maintain the service, prevent misuse, and improve reliability</li>
     </ul>
     <p>We do <strong>not</strong> sell, rent, or share your data with third parties for marketing or advertising purposes.</p>
@@ -238,9 +242,10 @@
     <!-- 4 -->
     <h2>4. Legal Basis for Processing (GDPR Article 6)</h2>
     <ul>
-      <li><strong>Consent (Art. 6(1)(a))</strong> — by downloading and using the app you consent to the processing described in this policy. You may withdraw consent at any time by deleting the app.</li>
-      <li><strong>Contract (Art. 6(1)(b))</strong> — processing necessary to deliver the service you have subscribed to.</li>
-      <li><strong>Legitimate interests (Art. 6(1)(f))</strong> — basic app functionality, security, fraud prevention, and statistics that are not linked to you, used to improve the app.</li>
+      <li><strong>Consent (Art. 6(1)(a))</strong> — given on the consent screen when you first open the app, for sending your chat messages and character settings to our AI providers. You may withdraw consent at any time by deleting the app or by contacting us.</li>
+      <li><strong>Contract (Art. 6(1)(b))</strong> — processing necessary to deliver the chat service and the subscription you have bought.</li>
+      <li><strong>Legitimate interests (Art. 6(1)(f))</strong> — security and abuse prevention (including the request counter per IP address), diagnostics, measuring our own App Store ads, and statistics that are not linked to you, used to improve the app. You can object to this at any time by contacting us.</li>
+      <li><strong>Legal obligation (Art. 6(1)(c))</strong> — keeping records of subscription transactions for accounting.</li>
     </ul>
 
     <!-- 5 -->
@@ -252,6 +257,7 @@
       <li>Share data with data brokers or ad networks</li>
       <li>Use third-party analytics SDKs that profile behaviour</li>
     </ul>
+    <p><strong>Measuring our own App Store ads:</strong> if you installed the app after tapping one of our ads in the App Store, the app may ask Apple which of our ad campaigns led to the install (Apple&rsquo;s AdServices attribution). We receive only campaign, ad group and keyword numbers, linked to the random ID described in section 2. This does not use the advertising identifier (IDFA), does not follow you across other apps or websites, and is not shared with anyone.</p>
 
     <!-- 6 -->
     <h2>6. Data Shared with Third-Party Services</h2>
@@ -263,7 +269,7 @@
       <tbody>
         <tr><td>Anthropic (Claude)</td><td>AI chat responses, memory extraction &amp; topic statistics</td><td>USA</td><td><a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></td></tr>
         <tr><td>Fal.ai</td><td>AI image generation</td><td>USA</td><td><a href="https://fal.ai/privacy" target="_blank">fal.ai/privacy</a></td></tr>
-        <tr><td>Supabase</td><td>Cloud data storage (characters and the app's photo library)</td><td>EU (Stockholm)</td><td><a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></td></tr>
+        <tr><td>Supabase</td><td>Our server and cloud storage: chat requests pass through it on the way to the AI provider (messages are not stored there); it stores characters, anonymous statistics, subscription records and the app's photo library</td><td>EU (Stockholm)</td><td><a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></td></tr>
         <tr><td>Apple StoreKit</td><td>Subscription payments</td><td>USA</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td></tr>
         <tr><td>Apple Speech Recognition</td><td>Voice-to-text transcription</td><td>USA</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td></tr>
       </tbody>
@@ -285,12 +291,13 @@
 
     <!-- 9 -->
     <h2>9. Data Storage and Retention</h2>
-    <p>Your character profiles are stored on Supabase servers (EU region) and on your device. Your chat messages and the photos you receive are stored only on your device; deleting the app deletes them. Topic statistics (section 2) contain no message text and no ID, and are deleted after 90 days. Data is associated only with your anonymous device ID — never with your name, email, or Apple ID.</p>
+    <p>Your character profiles are stored on Supabase servers (EU region) and on your device. Your chat messages and the photos you receive are stored only on your device; deleting the app deletes them. Topic statistics (section 2) contain no ID and are deleted after 90 days. Request counters per IP address are deleted within 60 days. Subscription records (section 10) are kept for as long as accounting rules require. Data is associated only with your anonymous device ID or a random ID — never with your name, email, or Apple ID.</p>
     <p>We retain your data for as long as you use the app. If you request deletion, we will remove all your data within <strong>30 days</strong> of your request.</p>
 
     <!-- 10 -->
     <h2>10. In-App Purchases</h2>
-    <p>Subscription payments are processed entirely by Apple via the App Store. We do not store, see, or have access to your payment information at any time.</p>
+    <p>Subscription payments are processed entirely by Apple via the App Store. We never see your card or other payment details, your name, your email or your Apple ID.</p>
+    <p>Apple sends our server a notice when a subscription starts, renews, is cancelled, expires or is refunded. The notice contains a transaction ID, the product, the price and currency, the country of the App Store account and, when available, a random ID created by the app. We use it to keep subscription status correct, for revenue statistics and for accounting.</p>
 
     <!-- 11 -->
     <h2>11. Push Notifications</h2>
