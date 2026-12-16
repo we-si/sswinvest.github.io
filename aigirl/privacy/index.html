@@ -167,6 +167,10 @@
       main { padding: 40px 20px 72px; }
       footer { padding: 20px; flex-direction: column; align-items: flex-start; }
       footer a { margin-left: 0; margin-top: 4px; }
+      table { font-size: 12.5px; }
+      thead th { padding: 8px 6px; font-size: 10.5px; letter-spacing: 0; }
+      tbody td { padding: 10px 6px; }
+      tbody td:last-child { overflow-wrap: anywhere; }
     }
   </style>
 </head>
@@ -184,13 +188,15 @@
   <main>
     <div class="eyebrow">Legal</div>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: December 1, 2026 &nbsp;·&nbsp; Effective: December 1, 2026</p>
+    <p class="meta">Last updated: December 16, 2026 &nbsp;·&nbsp; Effective: December 16, 2026</p>
 
-    <p>AI Girl is operated by <strong>SSW AS</strong>, a Norwegian company. This Privacy Policy explains what data we collect when you use our iOS application, how we use it, and your rights as a user. By using the app you agree to the practices described here.</p>
+    <p>AI Girl is operated by <strong>SSW AS</strong>, a Norwegian company. This Privacy Policy explains what data we collect when you use our iOS application (distributed through the App Store), how we use it, and your rights as a user. Please read it before you use the app. The Android app has its own policy at <a href="https://sswinvest.no/aigirl/android/privacy/">sswinvest.no/aigirl/android/privacy</a>.</p>
 
     <div class="callout">
-      <p><strong>Age requirement:</strong> AI Girl is strictly intended for users aged <strong>18 years or older</strong>. We do not knowingly collect data from anyone under 18. If we become aware that a user is under 18, we will delete their data immediately.</p>
+      <p><strong>Age requirement:</strong> AI Girl is strictly intended for users aged <strong>18 years or older</strong>. We do not knowingly collect data from anyone under 18. If we become aware that a user is under 18, we will delete the data we can identify as theirs without undue delay.</p>
     </div>
+
+    <p><strong>Voice calls, video calls and credits are part of app version 1.3.5 and later.</strong> Earlier versions of the app have no calls and use the microphone only for speech-to-text in the chat. Everything this policy says about calls applies only when you call her. The credit wallet is the exception: a wallet and its ID are created the first time you open the chat in version 1.3.5 or later (see section 2). The app never uses your camera.</p>
 
     <!-- 1 -->
     <h2>1. Data Controller</h2>
@@ -204,24 +210,37 @@
     <h2>2. Information We Collect</h2>
     <p><strong>Automatically collected:</strong></p>
     <ul>
-      <li>Device identifier (Apple Vendor ID / IDFV) — used solely to link your characters to your device. It is never tied to your name or Apple ID, and cannot be used to identify you across other apps.</li>
-      <li><strong>Usage statistics</strong> — how many messages are sent (not the text of your messages), which app photos are sent, when the subscription screen is shown, when a new character is created, and when a subscription starts or ends, together with the app version, the iOS version and the country of your App Store account. These are linked only to a random ID created on your device (not your device identifier), and never include your messages.</li>
-      <li><strong>Diagnostics</strong> — if the app crashes, freezes or runs slowly, it sends a short technical summary from Apple&rsquo;s MetricKit (for example the type of crash, launch time and memory use), linked only to the same random ID. It never includes your messages.</li>
-      <li><strong>IP address, for abuse prevention</strong> — when the app contacts our server, the server counts requests per IP address per hour to stop automated misuse. This counter is not linked to your device identifier, your characters or your messages, and is deleted within 60 days.</li>
-      <li><strong>Safety counter</strong> — we count how many times the app has referred someone to a crisis helpline (see our <a href="../safety/">Safety Policy</a>). The count has no ID and no message text.</li>
-      <li><strong>Topic statistics that are not linked to you</strong> — to understand what the app is used for and improve it, an automated system (an AI model run by Anthropic) reads chat messages at the moment they are sent and records only a general topic and a short general description (for example &ldquo;asks for a photo&rdquo;). The message itself is not stored, only the general topic and description, and the record contains no ID, name, IP address or anything else that links it to you or your device. These records are deleted automatically after 90 days. Because they cannot be linked to you, we cannot look up or delete an individual person&rsquo;s records; if you object to this processing, contact us at the address below.</li>
+      <li><strong>Device identifier</strong> (Apple's identifier for vendor, IDFV): used to link your characters to your device. It is never tied to your name or Apple ID, and cannot be used to identify you across other companies' apps.</li>
+      <li><strong>Wallet ID and ownership key</strong> (version 1.3.5 and later): the app keeps two random values in your iPhone's Keychain: a wallet ID that your credits and call time belong to, and an ownership key that stops other devices from using your characters or your credits (our server stores only a one-way hash of that key). The wallet ID starts out as the same value as the random ID used for statistics (below). Because they are kept in the Keychain, your credits are still there if you delete the app and install it again on the same iPhone. A copy is kept with the app's other data, so they are also part of a backup of your iPhone. A wallet (empty unless the app gives free starting credits) is created the first time you open the chat, even if you never buy credits. None of these are tied to your name or Apple ID. Because the same hashed ownership key is stored with your characters and with your wallet, we can relate the device identifier and the wallet ID to each other.</li>
+      <li><strong>Usage statistics</strong>: how the app is used, for example: when you open the app and how long you use it, how far you get in the introduction and which options you pick there, how many messages are sent (not the text of your messages), which app photos are shown, whether you allowed notifications and opened one, when a usage limit is reached, when a purchase screen is shown and for how long, when the app asks you to rate it, when a new character is created, when a subscription starts or ends, when credits are bought, when a call starts and ends, how long it lasted and whether it was a voice or video call, whether you answered when she called, your rating of a call, your progress in app features such as levels and activities, which language and theme you chose, which version of an app feature you were shown, whether you are a subscriber, and technical error messages (for example when a price could not be loaded or a video call failed), together with the app version, the iOS version and the country of your App Store account. These are linked to a random ID created on your device (a new one is created if you delete the app and install it again) and never include your messages or what was said in a call. When a new photo is generated for you, a short AI-written description of that photo (for example the place and the outfit, which can reflect what you asked for) is stored in the statistics and with the photo (see section 9). The random ID and the wallet ID are sent together with chat requests, and a purchase can carry both, so our server can relate them to each other.</li>
+      <li><strong>Diagnostics</strong>: once you are past the consent screen, the app sends short technical summaries from Apple&rsquo;s MetricKit: the type of a crash, how long a freeze lasted, and the average launch time. They are linked to the same random ID and never include your messages.</li>
+      <li><strong>Fair-use counters</strong>: our server counts how many messages and photos each random ID uses per day, to apply the limits described in the <a href="../terms/">Terms of Use</a>. Calls are counted per wallet ID in the same way. If an installation misuses the service, we may limit or block it; such a limit is linked only to the random ID or the wallet ID.</li>
+      <li><strong>IP address, for abuse prevention</strong>: when the app contacts our server, the server counts requests per IP address per hour to stop automated misuse. This counter is not linked to your device identifier, your characters or your messages, and is deleted within 60 days. When a credit wallet is created, a one-way hash of the IP address and the date is kept with it for up to three days, so that one network cannot create many wallets. Providers that your phone connects to directly (the call providers in section 12, and Fal.ai when a newly generated photo is downloaded) can see your IP address.</li>
+      <li><strong>Call records</strong> (only if you call her): when a call starts and how long it lasts, that your phone is an iPhone, the country of your App Store account and what was charged. They are linked to your wallet ID and are deleted after 90 days. Every change to your credit balance (a purchase, a call, another paid feature) is kept in a ledger for 400 days. Your wallet, your balance and your purchase records are kept until you ask us to delete them; purchase records are kept as long as accounting rules require.</li>
+      <li><strong>Safety counter</strong>: we count how many times the app has referred someone to a crisis helpline, in chat or in a call (see our <a href="../safety/">Safety Policy</a>). The count has no ID and no message text, and it is stored with the date only, not the time of day.</li>
+      <li><strong>Topic statistics that are not linked to you</strong>: to understand what the app is used for and improve it, we may at times let an automated system (an AI model run by Anthropic) read a sample of chat messages at the moment they are sent and record only a general topic and a short general description (for example &ldquo;asks for a photo&rdquo;). The message itself is not stored, only the general topic and description, and the record contains no ID, name, IP address or anything else that links it to you or your device. These records are deleted automatically after 90 days. Because they cannot be linked to you, we cannot look up or delete an individual person&rsquo;s records; if you object to this processing, contact us at the address below.</li>
+      <li><strong>Age range (only where the law requires it)</strong>: in some regions the law requires apps to confirm that users are adults. There, on iOS 26.2 and later, the app asks Apple for your age range. The app receives only the range (for example &ldquo;18 or older&rdquo;), never your date of birth, and the range itself is not stored. The outcome (18 or older, under 18, or not shared) is saved on your phone and recorded in our statistics under your random ID. If Apple says you are under 18, the app is locked and your characters are deleted from our server and from your phone, together with your chat messages and her notes about you; the statistics under that random ID are deleted afterwards.</li>
     </ul>
     <p><strong>Information you provide:</strong></p>
     <ul>
       <li>Character preferences created during onboarding (name, age, appearance, personality traits, language preference)</li>
       <li>Messages you send in chat</li>
-      <li>Voice input when using the speech-to-text feature — audio is processed on-device and via Apple's Speech Recognition service; we never store audio recordings</li>
+      <li><strong>Her notes about you</strong>: so that she can remember you, an AI model (run by Anthropic) writes short notes from what you tell her, for example your name, your job or your hobbies. The notes are stored only on your phone. They are sent along with your messages, and when a call starts, so that she can use them. They are not stored on our server.</li>
+      <li><strong>Voice input in the chat</strong>: if you use the microphone button to dictate a message, the audio is turned into text by Apple's Speech Recognition, on your device or on Apple's servers. We never receive or store the audio; only the text you choose to send becomes a message.</li>
+      <li><strong>Your voice during a call</strong>: see section 12.</li>
+      <li><strong>Reports of replies and photos</strong> (version 1.3.5 and later): if you press and hold an AI reply or photo to report it, we receive the reported reply or photo, the message you sent right before it, the reason you chose, the app version, the country of your App Store account, whether you are a subscriber and which version of an app feature you were shown. The report itself contains no ID and is deleted after 90 days. The usage statistics note at the same moment, under your random ID, that a report was made, the reason and which photo it was about (no text), so the two could in principle be matched by time.</li>
+      <li><strong>Reports from a call</strong>: if you report a problem from the call screen, we receive the reason you chose, whether it was a voice or video call, how far into the call it was, which look your character has, the app version, the country of your App Store account, whether you are a subscriber and which version of an app feature you were shown. If the reason is something she said, her last sentences on that call are sent with it. What you said is not sent. The report itself contains no name, account or device ID, and is deleted after 90 days. The usage statistics note at the same moment, under your random ID, that a report was made and the reason, so the two could in principle be matched by time.</li>
+      <li><strong>Call feedback</strong>: if the app asks you to rate a call and you write a comment, we receive your comment together with the rating, the length of the call, the app version, the country of your App Store account, whether you are a subscriber and which version of an app feature you were shown. It has no ID and is deleted after 90 days. The rating itself is noted at the same moment in the usage statistics under your random ID, so the two could in principle be matched by time.</li>
+      <li><strong>Purchases</strong>: see section 10.</li>
+      <li><strong>Support</strong>: if you write to us, we receive your email address and what you send us. The app's settings show a Support ID (version 1.3.5 and later) that you can copy and send to us if you need help with credits or your subscription. It consists of the wallet ID, the random ID if it is different and, if you subscribe, Apple's transaction ID for your subscription, together with the app version, the iOS version and the country. We receive it only if you send it to us. The Contact support link in the app's settings puts these lines into the email for you; you can remove them before you send it.</li>
     </ul>
     <p><strong>We do NOT collect:</strong></p>
     <ul>
-      <li>Your name, email address, or Apple ID</li>
+      <li>We do not ask for your name, email address or Apple ID. If you tell her your name or other facts about yourself, they become part of your messages and her notes about you, which are stored on your phone and sent to our AI providers as described in section 7. We get your email address only if you write to us.</li>
       <li>Precise location data (we see only the country of your App Store account)</li>
-      <li>Contacts or photos from your device library</li>
+      <li>Contacts, or photos and files from your device</li>
+      <li>Anything from your camera. The app never uses the camera, not even in video calls, and she cannot see you.</li>
+      <li>Recordings of calls. We never record or store the audio or video of a call. (Our video provider may, see section 12, and a text of the call is kept on your phone.)</li>
       <li>Health data from your device, or payment details such as card numbers</li>
       <li>Data from other apps or websites</li>
     </ul>
@@ -231,23 +250,25 @@
     <ul>
       <li>To generate and display your AI companion characters</li>
       <li>To store your characters (your chat messages stay on your device)</li>
-      <li>To produce statistics about what the app is used for, without linking them to you (see section 2)</li>
-      <li>To personalise AI responses based on information you share in chat</li>
+      <li>To let you talk with your companion in voice and video calls</li>
+      <li>To personalise AI responses based on information you share in chat and in calls</li>
       <li>To generate AI images based on character settings you chose</li>
-      <li>To send push notifications (only if you opted in)</li>
-      <li>To keep subscription status correct and for accounting (see section 10)</li>
+      <li>To keep track of your credits, your call time and your purchases, to keep subscription status correct, and for accounting (see section 10)</li>
+      <li>To produce statistics about what the app is used for (see section 2)</li>
+      <li>To show notifications from your companion (only if you allow them)</li>
       <li>To see which of our own App Store ads lead to installs (see section 5)</li>
+      <li>To review reported content and improve safety</li>
       <li>To maintain the service, prevent misuse, and improve reliability</li>
     </ul>
-    <p>We do <strong>not</strong> sell, rent, or share your data with third parties for marketing or advertising purposes.</p>
+    <p>We do <strong>not</strong> sell or rent your data, and we do not share it with third parties for marketing or advertising purposes. One provider, LemonSlice, may use the content it receives in a video call for its own purposes, as described in section 12. What the other providers may keep for their own operation is described in sections 6 and 12.</p>
 
     <!-- 4 -->
-    <h2>4. Legal Basis for Processing (GDPR Article 6)</h2>
+    <h2>4. Legal Basis for Processing (GDPR Articles 6 and 9)</h2>
     <ul>
-      <li><strong>Consent (Art. 6(1)(a))</strong> — given on the consent screen when you first open the app, for sending your chat messages and character settings to our AI providers. You may withdraw consent at any time by deleting the app or by contacting us.</li>
-      <li><strong>Contract (Art. 6(1)(b))</strong> — processing necessary to deliver the chat service and the subscription you have bought.</li>
-      <li><strong>Legitimate interests (Art. 6(1)(f))</strong> — security and abuse prevention (including the request counter per IP address), diagnostics, measuring our own App Store ads, and statistics that are not linked to you, used to improve the app. You can object to this at any time by contacting us.</li>
-      <li><strong>Legal obligation (Art. 6(1)(c))</strong> — keeping records of subscription transactions for accounting.</li>
+      <li><strong>Consent (Art. 6(1)(a) and, for sensitive information you choose to share about yourself, Art. 9(2)(a))</strong>: given on the consent screen when you first open the app, before your first call (your voice and the call data sent to OpenAI) and before your first video call (what she says being sent to the video provider, including that provider's own use described in section 12). You can withdraw consent at any time: stop using the feature, take back the microphone permission in iPhone Settings, delete your character in the app, or write to us. Withdrawing does not affect processing that has already taken place, and it does not remove what the video provider has already received; for that, contact LemonSlice (section 12). Deleting the app stops further processing but does not delete what is stored on our server; to delete that, delete your character first or write to us.</li>
+      <li><strong>Contract (Art. 6(1)(b))</strong>: processing necessary to deliver the service you have subscribed to or bought credits for.</li>
+      <li><strong>Legal obligation (Art. 6(1)(c))</strong>: keeping records of purchases as accounting rules require, and confirming age where the law requires it.</li>
+      <li><strong>Legitimate interests (Art. 6(1)(f))</strong>: security and abuse prevention (including the request counter per IP address), diagnostics, measuring our own App Store ads, and statistics used to improve the app. You can object to this at any time by contacting us.</li>
     </ul>
 
     <!-- 5 -->
@@ -255,88 +276,125 @@
     <p>AI Girl does <strong>not</strong> track you across other companies' apps or websites. We do not:</p>
     <ul>
       <li>Use advertising identifiers (IDFA)</li>
-      <li>Build advertising profiles</li>
+      <li>Show ads or build advertising profiles</li>
       <li>Share data with data brokers or ad networks</li>
       <li>Use third-party analytics SDKs that profile behaviour</li>
     </ul>
-    <p><strong>Measuring our own App Store ads:</strong> if you installed the app after tapping one of our ads in the App Store, the app may ask Apple which of our ad campaigns led to the install (Apple&rsquo;s AdServices attribution). We receive only campaign, ad group and keyword numbers, linked to the random ID described in section 2. This does not use the advertising identifier (IDFA), does not follow you across other apps or websites, and is not shared with anyone.</p>
+    <p><strong>Measuring our own App Store ads:</strong> once you are past the consent screen, the app asks Apple whether the install came from one of our ads in the App Store (Apple&rsquo;s AdServices attribution). Only if it did, we receive the numbers of the campaign, ad group, keyword and ad, whether it was a new download, and the country or region, linked to the random ID described in section 2. This does not use the advertising identifier (IDFA), does not follow you across other apps or websites, and is not shared with anyone.</p>
 
     <!-- 6 -->
-    <h2>6. Data Shared with Third-Party Services</h2>
-    <p>To operate the app, your data is processed by the following third-party providers. Each acts as a data processor on our behalf and is contractually prohibited from using your data for any purpose other than delivering their service to us.</p>
+    <h2>6. Service Providers</h2>
+    <p>To operate the app, your data is processed by the following providers. Anthropic, Fal.ai, Supabase and OpenAI act as data processors on our behalf: they may use your data to deliver their service to us and, as their terms state, to prevent abuse and comply with the law. Some providers also create anonymised or aggregated usage data for their own product development. Apple is a separate controller for payments and for the services of your iPhone. LemonSlice and LiveKit are processors for delivering the video, and separate controllers for the uses described in section 12.</p>
     <table>
       <thead>
         <tr><th>Service</th><th>Purpose</th><th>Country</th><th>Privacy Policy</th></tr>
       </thead>
       <tbody>
-        <tr><td>Anthropic (Claude)</td><td>AI chat responses, memory extraction &amp; topic statistics</td><td>USA</td><td><a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></td></tr>
+        <tr><td>Anthropic (Claude)</td><td>AI chat responses, her notes about you &amp; topic statistics</td><td>USA</td><td><a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></td></tr>
         <tr><td>Fal.ai</td><td>AI image generation</td><td>USA</td><td><a href="https://fal.ai/privacy" target="_blank">fal.ai/privacy</a></td></tr>
-        <tr><td>Supabase</td><td>Our server and cloud storage: chat requests pass through it on the way to the AI provider (messages are not stored there); it stores characters, anonymous statistics, subscription records and the app's photo library</td><td>EU (Stockholm)</td><td><a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></td></tr>
-        <tr><td>Apple StoreKit</td><td>Subscription payments</td><td>USA</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td></tr>
-        <tr><td>Apple Speech Recognition</td><td>Voice-to-text transcription</td><td>USA</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td></tr>
+        <tr><td>Supabase</td><td>Our server and cloud storage: chat requests pass through it on the way to the AI provider (messages are not stored there); it stores characters, statistics, reports, credit balances, purchase and call records, and the app's photo library</td><td>Database and file storage: EU (Stockholm). The server code that passes requests on runs in the Supabase region nearest to you.</td><td><a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></td></tr>
+        <tr><td>Apple (App Store)</td><td>Payments for subscriptions and credits. Apple confirms each purchase to the app and to our server (see section 10).</td><td>USA / Ireland</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td></tr>
+        <tr><td>Apple Speech Recognition</td><td>Voice input in the chat: turns what you dictate into text</td><td>USA</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td></tr>
+        <tr><td>Apple (services on your iPhone)</td><td>Tells the app whether an install came from one of our ads (section 5), your age range where the law requires it (section 2), and, if we use it, that the app is a genuine copy (section 14)</td><td>USA</td><td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td></tr>
+        <tr><td>OpenAI</td><td>Voice and video calls: turns your speech into her spoken replies in real time (see section 12)</td><td>USA. OpenAI and its subcontractors may also process data in other countries.</td><td><a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></td></tr>
+        <tr><td>LemonSlice</td><td>Video calls only: creates the video of her from her AI voice. LemonSlice may also use what it receives for its own purposes, see section 12.</td><td>USA</td><td><a href="https://lemonslice.com/privacy" target="_blank">lemonslice.com/privacy</a></td></tr>
+        <tr><td>LiveKit</td><td>Video calls only: carries the video and sound of her to your phone. LiveKit keeps technical connection data for its own operation, see section 12.</td><td>USA and other regions</td><td><a href="https://livekit.com/legal/privacy-policy" target="_blank">livekit.com/legal/privacy-policy</a></td></tr>
       </tbody>
     </table>
 
     <!-- 7 -->
     <h2>7. Consent for AI Data Processing</h2>
-    <p>By using AI Girl you explicitly consent to the following personal data being shared with third-party AI providers in order to deliver core app functionality:</p>
+    <p>When you tap the button on the consent screen, you consent to the data below being sent to Anthropic and Fal.ai. When you tap Continue before your first call, you consent to what is described for OpenAI and to the text of the call being sent to Anthropic afterwards. When you tap Continue before your first video call (or Turn on video during a call), you consent to what is described for LemonSlice. LiveKit only carries her video and sound to your phone (section 12). Nothing is sent to the call providers before that.</p>
     <ul>
-      <li><strong>Anthropic (Claude):</strong> your chat messages and character settings are sent to Anthropic's API to generate AI responses. Anthropic is based in the United States.</li>
-      <li><strong>Fal.ai:</strong> your character appearance settings are sent to Fal.ai's API to generate AI images. Fal.ai is based in the United States.</li>
+      <li><strong>Anthropic (Claude):</strong> your chat messages, her notes about you, character settings and the country of your App Store account (so that she can give the right crisis helpline) are sent to Anthropic's API to generate AI responses. If you call her, the text of the last part of the call is sent there when the call ends, to update her notes about you (section 12). Anthropic is based in the United States. According to Anthropic, data sent through its API is not used to train its models and is deleted within 30 days, or kept for up to two years if its automated safety systems flag it.</li>
+      <li><strong>Fal.ai:</strong> your character's appearance settings, pictures of her and a short AI-written description of the scene (for example the place and the outfit, which can reflect what you asked for) are sent to Fal.ai's API through our server to generate AI images. The finished photo is downloaded directly from Fal.ai, so Fal.ai can see your IP address. Fal.ai is based in the United States.</li>
+      <li><strong>OpenAI (calls only):</strong> if you call her, your voice is streamed to OpenAI during the call, together with her character settings, her notes about you, your latest chat messages and the last part of your previous call, so that she can talk with you and remember you. OpenAI is based in the United States. The app asks for your consent before your first call. If you never call, nothing is sent to OpenAI.</li>
+      <li><strong>LemonSlice and LiveKit (video calls only):</strong> in a video call, what she says to you is sent as audio to LemonSlice, which creates the video of her, and the video reaches your phone through LiveKit. LemonSlice is based in the United States; LiveKit is a United States company that also uses servers in other regions. The app asks for your consent before your first video call. If you never make a video call, nothing is sent to them.</li>
     </ul>
-    <p>Without this data sharing, the core chat and image features of the app cannot function. You may withdraw this consent at any time by deleting the app, which will also stop all data transmission to these providers. To request deletion of data already processed, contact us at <a href="mailto:post@sswinvest.no">post@sswinvest.no</a>.</p>
+    <p>Without Anthropic and Fal.ai, the core chat and image features cannot function. Calls are optional. Section 4 describes how you withdraw consent.</p>
     <p>This disclosure is made in accordance with Apple App Store Review Guideline 5.1.2(i).</p>
 
     <!-- 8 -->
     <h2>8. International Data Transfers</h2>
-    <p>Some of our service providers are based in the United States. When your data is processed by these providers it is transferred outside the EU/EEA. We ensure adequate protection through Standard Contractual Clauses (SCCs) as approved by the European Commission.</p>
+    <p>Some of our service providers are based in the United States. When your data is processed by these providers it is transferred outside the EU/EEA. We ensure adequate protection through Standard Contractual Clauses (SCCs) as approved by the European Commission, or another valid transfer mechanism such as the EU&ndash;US Data Privacy Framework. For the video provider's own use described in section 12, the provider is a separate controller in the United States. That part is not covered by our processor agreement and takes place only on the basis of your consent before your first video call. The United States does not give the same level of data protection as the EEA.</p>
 
     <!-- 9 -->
-    <h2>9. Data Storage and Retention</h2>
-    <p>Your character profiles are stored on Supabase servers (EU region) and on your device. Your chat messages and the photos you receive are stored only on your device; deleting the app deletes them. Topic statistics (section 2) contain no ID and are deleted after 90 days. Request counters per IP address are deleted within 60 days. Subscription records (section 10) are kept for as long as accounting rules require. Data is associated only with your anonymous device ID or a random ID — never with your name, email, or Apple ID.</p>
-    <p>We retain your data for as long as you use the app. If you request deletion, we will remove all your data within <strong>30 days</strong> of your request.</p>
+    <h2>9. Data Storage, Retention and Deletion</h2>
+    <p>Your character profiles are stored on Supabase servers (EU region) and on your device. Your chat messages, her notes about you and the text of your most recent call are stored only on your device (and in your own iPhone backup, if you use one). Photos she has sent you are saved in the app on your phone; deleting the app deletes all of this from your phone. A photo that is generated for you on request is also saved, with its short description, in our photo library on our server. It carries no ID, may be reviewed by us and may later be shown to other users whose character has the same look. It is not deleted when you delete your character.</p>
+    <p>Data on our server is associated only with your device identifier, your wallet ID or a random ID. We cannot see which Apple ID a purchase belongs to; Apple's transaction ID is the only link. We have your email address together with these IDs only if you write to us and include your Support ID.</p>
+    <table>
+      <thead>
+        <tr><th>Data</th><th>How long we keep it</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Character profile</td><td>Until you delete the character in the app, or ask us to</td></tr>
+        <tr><td>Reports and call feedback</td><td>90 days</td></tr>
+        <tr><td>Call records in the wallet (start, length, charge)</td><td>90 days. Call start, end and length are also part of the usage statistics (below).</td></tr>
+        <tr><td>Credit ledger (each change to your balance)</td><td>400 days</td></tr>
+        <tr><td>Wallet, credit balance and purchase records, and Apple's notices about your subscription</td><td>Until you ask us to delete them; purchase records as long as accounting rules require</td></tr>
+        <tr><td>Request counters per IP address</td><td>Within 60 days</td></tr>
+        <tr><td>Topic statistics (no ID)</td><td>90 days</td></tr>
+        <tr><td>Usage statistics, diagnostics and fair-use counters (random ID)</td><td>Until you ask us to delete them</td></tr>
+        <tr><td>Subscription record (Apple's transaction ID, product and expiry), the App Attest key record if we use it, and any limit placed on an installation</td><td>Until you ask us to delete them</td></tr>
+        <tr><td>Photos generated on request (no ID)</td><td>Until we remove them from the library</td></tr>
+        <tr><td>Audio and video of calls</td><td>Never stored by us</td></tr>
+      </tbody>
+    </table>
+    <p><strong>How to delete your data:</strong></p>
+    <ul>
+      <li><strong>In the app:</strong> open the chat, tap the gear icon &rarr; Delete girlfriend and start over. This deletes your character from our servers (you need to be online) and, on your phone, all chat messages, her notes about you and the text of your last call. Photos she has sent stay in the app's private storage until you delete the app. Delete chat history removes only the messages; her notes about you remain until you delete the character. Deleting a character does not delete your credits, purchase records, call records or statistics.</li>
+      <li><strong>By email:</strong> delete your character in the app first, then write to <a href="mailto:post@sswinvest.no">post@sswinvest.no</a> and include the Support ID from the app's settings (version 1.3.5 and later) so that we can find your statistics, credits and call records. Statistics from an earlier installation that used another random ID can only be found if you have the Support ID from that installation. We delete what we find within 30 days of your request, except purchase records that accounting rules require us to keep. Unused credits are lost when the wallet is deleted. Reports carry no ID, so tell us roughly when you made one if you want it removed before the 90 days have passed.</li>
+    </ul>
+    <p>Deleting the app deletes what is in the app on your phone, but not the data on our server: your character profile stays unless you delete the character in the app before you delete the app, and your statistics, credits and purchase records stay until you ask us to delete them. If the app is already deleted, write to us: a newly installed app cannot reach the old profile. The wallet ID and the ownership key stay in your iPhone's Keychain, so that credits you have paid for are not lost if you install the app again.</p>
 
     <!-- 10 -->
     <h2>10. In-App Purchases</h2>
-    <p>Subscription payments are processed entirely by Apple via the App Store. We never see your card or other payment details, your name, your email or your Apple ID.</p>
-    <p>Apple sends our server a notice when a subscription starts, renews, is cancelled, expires or is refunded. The notice contains a transaction ID, the product, the price and currency, the country of the App Store account and, when available, a random ID created by the app. We use it to keep subscription status correct, for revenue statistics and for accounting.</p>
+    <p>Subscriptions and credits are bought through the App Store. Payment is processed entirely by Apple; we never see your card or other payment details, your name, your email or your Apple ID.</p>
+    <p>When you buy, the app sends Apple's signed receipt for that purchase to our server, so that the subscription or the credits can be added to your installation. For a subscription the receipt is sent again at each new period and after you reinstall the app or restore your purchase, with the random ID the app has then. The receipt contains a transaction ID, the product, the time, the price and currency and the country of the App Store account. For credits we store these details linked to your wallet ID. For a subscription we store Apple's transaction ID, the product and when it expires, linked to your random ID. So that a purchase can be matched to your installation, the app also gives Apple the random ID with the purchase; for a subscriber, Apple's transaction ID can therefore connect the random IDs of an old and a new installation.</p>
+    <p>Apple also sends our server a notice about each change to a subscription (for example start, renewal, auto-renewal switched off or on, a failed renewal, expiry or refund) and about purchases of credits and their refunds. We store the notice as Apple sends it: it contains transaction IDs, the product, the price and currency, the dates, the country of the App Store account and the random ID the app gave Apple with the purchase. We use it to keep subscription status correct, to remove refunded credits, for revenue statistics and for accounting.</p>
 
     <!-- 11 -->
-    <h2>11. Push Notifications</h2>
-    <p>Notifications are opt-in only and requested during onboarding. They are scheduled on your device; we do not store a notification token. You can disable notifications at any time in your iPhone Settings or within the app settings.</p>
+    <h2>11. Notifications</h2>
+    <p>Notifications are optional and requested during onboarding. They are scheduled on your device; we do not store a notification token. Whether notifications are on is saved with your character profile. You can turn them off at any time in the app settings or in iPhone Settings.</p>
 
     <!-- 12 -->
-    <h2>12. Voice and Microphone</h2>
-    <p>The microphone is used only for the speech-to-text chat feature. Audio is transcribed on-device using Apple's Speech Recognition framework. We never record, transmit, or store raw audio. Microphone access is requested on first use and can be revoked in iPhone Settings at any time.</p>
+    <h2>12. Voice Calls, Video Calls and the Microphone</h2>
+    <p>The microphone is used for two things, and only while you use them: voice input in the chat (section 2), and calls. In a call, the microphone is switched on from the moment you start or answer the call until the call ends. Normally no sound is sent before she has answered. If her first words are delayed, the microphone opens after about ten seconds so that you can be heard. iOS asks for the microphone permission the first time, and you can take it back at any time in iPhone Settings. The app never uses your camera.</p>
+    <p><strong>Voice calls.</strong> While a call is connected, the sound from your microphone is streamed directly from your phone to OpenAI, which turns your speech into text and generates her spoken replies in real time. To let her know who you are, our server gives OpenAI the following for that call: her character settings (name, age, personality and language), her notes about you, your latest chat messages (up to 40), the last part of your previous call, how long ago you last talked, and the country of your App Store account, so that she can give the right crisis helpline. We do not give OpenAI your device identifier, wallet ID or any account information. Because your phone connects directly, OpenAI can see your IP address. If you type a message to her during a call, the text is sent to OpenAI in the same way as your voice. We do not record the call, and no audio reaches or is stored on our server. According to OpenAI, data sent through its API is not used to train its models unless the company using the API opts in, and may be kept for up to 30 days to detect abuse, or longer where the law requires it or OpenAI needs it to protect its services or others.</p>
+    <p><strong>After a call.</strong> If you said something in the call, a text version of the last part of it (up to 40 lines of what you and she said) is sent when the call ends, through our server, to Anthropic to update her notes about you; it is not stored on our server. Switching between voice and video ends one call and starts another, so the text is sent then too. Up to 30 lines stay on your phone so that she can remember the call. They are replaced by your next call and deleted when you delete the character. When you call again, part of that text is given to OpenAI as described above.</p>
+    <p><strong>Video calls.</strong> A video call works like a voice call, with her face added. Your voice goes to OpenAI as in a voice call, and not to the video providers. In addition:</p>
+    <ul>
+      <li>Her AI-generated voice, that is, what she says to you, is sent from your phone to our video provider (currently LemonSlice, United States), which creates the video of her. Because she is talking to you, what she says can include things you have told her, such as your name.</li>
+      <li>The video and sound of her reach your phone through a video room run by LiveKit. Your phone sends no sound and no picture into that room.</li>
+      <li>We give the video provider a picture of her from the app's photo library and nothing about you: no ID, no account information, no notes and no messages. Because your phone connects directly, LemonSlice and LiveKit can see your IP address, and LiveKit also receives technical information about the connection, such as your phone model and iOS version.</li>
+      <li><strong>LemonSlice's own use:</strong> according to its terms, LemonSlice may record, store, review and process the audio and video it handles, together with its service providers, and may use them to improve its services and to train its AI models. For that use LemonSlice is its own data controller, not our processor, and its privacy policy applies. LemonSlice sets no fixed time limit for how long it keeps this material, and we cannot withdraw its right to use it. Deleting it later does not undo models already trained on it. We cannot retrieve or delete it for you; to object (a right you have if you are in the EEA or the United Kingdom) or to ask for deletion, write to <a href="mailto:support@lemonslice.com">support@lemonslice.com</a>. If you do not want this, use voice calls instead of video calls.</li>
+      <li><strong>LiveKit:</strong> according to LiveKit, the video and sound are passed on and not stored. LiveKit keeps technical connection data for its own operation, normally for up to 60 days.</li>
+    </ul>
+    <p>The app asks for your consent before your first call and again before your first video call. The voice and the face in a call are generated by AI. You are talking to an AI, not a human.</p>
 
     <!-- 13 -->
-    <h2>13. Data Security</h2>
-    <p>We implement appropriate technical and organisational measures to protect your data against unauthorised access, loss, or misuse. All data in transit is encrypted using HTTPS/TLS.</p>
+    <h2>13. Reporting AI Content</h2>
+    <p>From version 1.3.5 you can report any AI reply or photo by pressing and holding it in the chat and choosing a reason, and you can report a problem from the call screen. Section 2 describes what a report contains. Reports are used only to review the content, fix problems and improve safety.</p>
 
     <!-- 14 -->
-    <h2>14. Children's Privacy</h2>
-    <p>AI Girl is not directed at children. We do not knowingly collect personal data from anyone under 18 years of age. If you are a parent or guardian and believe your child has used this app, please contact us immediately at <a href="mailto:post@sswinvest.no">post@sswinvest.no</a> and we will delete all associated data.</p>
+    <h2>14. Data Security</h2>
+    <p>We implement appropriate technical and organisational measures to protect your data against unauthorised access, loss, or misuse. All data in transit is encrypted using HTTPS/TLS or the equivalent for calls. The app contains no secret keys. Chat and image requests go through our protected servers. For a call, our server issues a key that is valid for a short time, and your phone then connects directly to the call providers.</p>
+    <p>To check that requests come from a genuine copy of the app, the app may use Apple's App Attest. The phone then creates a key that never leaves it, Apple confirms that the key belongs to a genuine copy of the app, and our server stores the public part of the key together with your random ID and wallet ID.</p>
 
     <!-- 15 -->
-    <h2>15. Your Rights (GDPR)</h2>
-    <p>As a user, you have the following rights under the GDPR and the Norwegian Personal Data Act (<em>personopplysningsloven</em>):</p>
-    <ul>
-      <li><strong>Right of access</strong> — request a copy of the data we hold about you</li>
-      <li><strong>Right to rectification</strong> — request correction of inaccurate data</li>
-      <li><strong>Right to erasure</strong> — request deletion of all your data</li>
-      <li><strong>Right to data portability</strong> — receive your data in a portable format</li>
-      <li><strong>Right to object</strong> — object to certain types of processing</li>
-      <li><strong>Right to restrict processing</strong> — request that we limit how we use your data</li>
-      <li><strong>Right to withdraw consent</strong> — at any time by deleting the app or contacting us</li>
-    </ul>
-    <p>You also have the right to lodge a complaint with <strong>Datatilsynet</strong> (the Norwegian Data Protection Authority) at <a href="https://www.datatilsynet.no" target="_blank">datatilsynet.no</a>.</p>
+    <h2>15. Children's Privacy</h2>
+    <p>AI Girl is not directed at children. We do not knowingly collect personal data from anyone under 18 years of age. If you are a parent or guardian and believe your child has used this app, please contact us immediately at <a href="mailto:post@sswinvest.no">post@sswinvest.no</a> and we will delete all associated data.</p>
 
     <!-- 16 -->
-    <h2>16. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the "Last updated" date at the top of this page. Continued use of the app after changes are posted constitutes your acceptance of the updated policy.</p>
+    <h2>16. Your Rights (GDPR)</h2>
+    <p>Under the GDPR and the Norwegian Personal Data Act (personopplysningsloven) you have the right of access, rectification, erasure, data portability, objection, restriction of processing, and to withdraw consent at any time. Contact us at <a href="mailto:post@sswinvest.no">post@sswinvest.no</a>. You also have the right to lodge a complaint with <strong>Datatilsynet</strong> (the Norwegian Data Protection Authority) at <a href="https://www.datatilsynet.no" target="_blank">datatilsynet.no</a>, or with the data protection authority in the country where you live.</p>
 
     <!-- 17 -->
-    <h2>17. Contact Us</h2>
+    <h2>17. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the "Last updated" date at the top of this page. If a change needs your consent, the app will ask for it.</p>
+
+    <!-- 18 -->
+    <h2>18. Contact Us</h2>
     <p>For privacy questions, data access requests, or deletion requests, please contact us:</p>
     <p>
       <strong>SSW AS</strong><br>
